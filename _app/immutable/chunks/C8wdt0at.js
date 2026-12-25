@@ -1,0 +1,2 @@
+import"./D0Iyvv0v.js";import{p as s,N as i,t as n,O as _,h as f,n as m,o,y as u,x as h}from"./F9fDNSU5.js";import{s as c,p as d}from"./BWqGlMmI.js";var v=h('<a target="_blank" rel="noreferrer" class="svelte-1cmom8r"> </a>');function y(a,t){s(t,!0);let r=u(()=>t.title_ru||t.title_en?d.data.i18n.lang==="ru"?t.title_ru:t.title_en:t.title||t.href);var e=v(),l=i(e);n(()=>{c(e,"href",`https://${t.href??""}`),_(l,`${f(r)??""} ↗`)}),m(a,e),o()}export{y as U};
+//# sourceMappingURL=C8wdt0at.js.map

@@ -1,0 +1,2 @@
+const e=[{id:"awdee",title:"Оди — издание для дизайнеров"},{id:"stamps",title:"Коллекция марок"},{id:"box39",title:"Box39 — кастом-ателье"},{id:"bestblendercourse",title:"Бест Блендер Курс"},{id:"vmeste",title:"Вместе.ру — соцсеть для соседей"},{id:"bureau",title:"Школа Бюро Горбунова"},{id:"concepts",title:"Концепты"},{id:"memento",title:"Memento — голосовые напоминания"},{id:"gameslooper",title:"Gameslooper — обмен дисками"}];export{e as d};
+//# sourceMappingURL=bfv5ji20.js.map
